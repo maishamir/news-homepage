@@ -1,3 +1,29 @@
 @use "../../styles/mixins" as *;
 @use "../../styles/typography" as *;
 @use "../../styles/variables" as *;
+
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &__logo {
+
+    }
+
+    &__nav {
+        display: flex;
+        list-style-type: none;
+        gap: 2.5rem;
+    }
+
+    &__item {
+        @include tp6;
+        color: $navy-600;
+        cursor: pointer;
+
+        &:hover {
+            color: $red-500;
+        }
+    }
+}
