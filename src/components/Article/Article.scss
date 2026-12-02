@@ -1,3 +1,40 @@
 @use "../../styles/mixins" as *;
 @use "../../styles/typography" as *;
 @use "../../styles/variables" as *;
+
+.article {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+
+  &__img {
+    height: 129px;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  &__num {
+    @include tp3;
+    color: $red-500;
+  }
+
+  &__title {
+    @include tp5;
+    color: $navy-950;
+    cursor: pointer;
+    display: inline;
+
+    &:hover {
+        color: $red-500
+    }
+  }
+
+  &__summary {
+    @include tp6;
+    color: $navy-600;
+  }
+}
