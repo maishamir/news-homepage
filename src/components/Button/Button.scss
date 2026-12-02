@@ -1,0 +1,18 @@
+@use "../../styles/mixins" as *;
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.button {
+    background-color: $navy-950;
+    color: white;
+    @include tp7;
+    text-transform: uppercase;
+    border: none;
+    padding: 0.5rem 2rem;
+    cursor: pointer;
+
+    &:hover, &:active {
+        background-color: $red-500;
+        color: $navy-950;
+    }
+}
