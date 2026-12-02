@@ -1,3 +1,53 @@
 @use "../../styles/mixins" as *;
 @use "../../styles/typography" as *;
 @use "../../styles/variables" as *;
+
+.articleCard {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem 2rem 1.5rem;
+  gap: 2rem;
+  background-color: $navy-950;
+
+  &__label {
+    @include tp3;
+    color: $gold-400;
+  }
+
+  &__articles {
+    hr {
+        border: none;
+        border-top: 1px solid $navy-600;
+        margin: 2rem 0;
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+
+    &:last-child {
+        hr {
+           display: none;
+        }
+    }
+  }
+
+  &__title {
+    @include tp4;
+    color: white;
+    cursor: pointer;
+
+    &:hover {
+        color: $gold-400;
+    }
+  }
+
+  &__summary {
+    @include tp6;
+    color: $grey-300;
+  }
+
+}

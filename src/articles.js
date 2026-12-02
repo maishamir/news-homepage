@@ -1,4 +1,4 @@
-export default articles = [
+export const articles = [
     {
         "id": 1,
         "title": "Reviving Retro PCs",
