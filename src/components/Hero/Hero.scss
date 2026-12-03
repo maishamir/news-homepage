@@ -10,6 +10,11 @@
     align-items: flex-start;
     &__img {
         width: 100%;
+        @include tablet {
+            height: 300px;
+            object-fit: cover;
+            object-position: top;
+        }
     }
 
     &__title {

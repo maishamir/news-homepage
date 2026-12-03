@@ -1,5 +1,13 @@
+@use "./styles/mixins" as *;
+@use "./styles/variables" as *;
+
+
 .app {
   padding: 1.75rem 1rem;
+
+  @include tablet {
+    padding: 1.75rem 5rem;
+  }
 
   &__content {
     display: flex;
