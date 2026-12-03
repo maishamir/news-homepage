@@ -1,17 +1,28 @@
 import "./App.scss";
+import { articles } from "./articles";
 import Article from "./components/Article/Article";
 import ArticleCard from "./components/ArticleCard/ArticleCard";
-import Button from "./components/Button/Button";
+import Hero from "./components/Hero/Hero";
 import Menu from "./components/Menu/Menu";
 
 function App() {
+  let articleList = articles.filter(article => !article.featured)
   return (
-    <>
+    <div className="app">
       <Menu />
-      <Button />
-      <Article />
-      <ArticleCard />
-    </>
+      <main className="app__content">
+        <Hero />
+        <div className="app__articleCard">
+          <ArticleCard />
+        </div>
+
+        <div className="app__articles">
+          {articleList.map((article) => {
+            return <Article key={article.id} id={article.id} title={article.title} img={article?.img}/>;
+          })}
+        </div>
+      </main>
+    </div>
   );
 }
 

@@ -1,5 +1,6 @@
 import "./Menu.scss";
 import logo from "../../assets/images/logo.svg";
+import menuIcon from "../../assets/images/icon-menu.svg";
 
 function Menu() {
   return <header className="menu">
@@ -12,6 +13,8 @@ function Menu() {
         <li className="menu__item">Trending</li>
         <li className="menu__item">Categories</li>
       </ul>
+      
+    <img src={menuIcon} alt="" className="menu__hamburger" />
     </nav>
   </header>;
 }
