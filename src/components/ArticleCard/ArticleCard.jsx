@@ -10,7 +10,7 @@ function ArticleCard() {
       <div className="articleCard__articles">
         {featured.map((art) => {
           return (
-            <div className="articleCard__item">
+            <div className="articleCard__item" key={art.id}>
               <p className="articleCard__title">{art.title}</p>
               <p className="articleCard__summary">{art.summary}</p>
               <hr />

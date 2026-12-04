@@ -1,6 +1,5 @@
 import React from "react";
 import heroImg from "../../assets/images/image-web-3-mobile.jpg";
-import heroImgDktp from "../../assets/images/image-web-3-desktop.jpg";
 import "./Hero.scss";
 import Button from "../Button/Button";
 

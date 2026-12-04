@@ -17,3 +17,9 @@
     @content;
   }
 }
+
+@mixin small-screen {
+  @media (max-width:( $desktop-breakpoint - 1px)) {
+    @content;
+  }
+}
