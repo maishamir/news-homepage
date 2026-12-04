@@ -1,31 +1,52 @@
-
 @use "../../styles/typography" as *;
 @use "../../styles/mixins" as *;
 @use "../../styles/variables" as *;
 
 .hero {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: flex-start;
+  &__img {
+    width: 100%;
+    @include tablet {
+      height: 300px;
+      object-fit: cover;
+      object-position: top;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    @include desktop {
+      flex-direction: row;
+      gap: 2rem;
+    }
+  }
+
+  &__title {
+    @include tp2;
+    color: $navy-950;
+    @include desktop {
+    }
+  }
+
+  &__body {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
     align-items: flex-start;
-    &__img {
-        width: 100%;
-        @include tablet {
-            height: 300px;
-            object-fit: cover;
-            object-position: top;
-        }
+    @include desktop {
+      // flex-direction: row;
+      gap: 2rem;
     }
+  }
 
-    &__title {
-        @include tp2;
-        color: $navy-950;
-    }
-
-    &__text {
-        @include tp6;
-        color: $navy-600;
-    }
-
-    
+  &__text {
+    @include tp6;
+    color: $navy-600;
+  }
 }

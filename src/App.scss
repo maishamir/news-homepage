@@ -1,23 +1,56 @@
 @use "./styles/mixins" as *;
 @use "./styles/variables" as *;
 
-
 .app {
   padding: 1.75rem 1rem;
+  margin: 0 auto;
 
   @include tablet {
     padding: 1.75rem 5rem;
   }
 
+  @include desktop {
+    padding: 89px 165px 165px 125px;
+  }
+
+  @include lg-desktop {
+    max-width: 90vw;
+  }
   &__content {
     display: flex;
     flex-direction: column;
     gap: 4rem;
+
+    @include desktop {
+      display: grid;
+      grid-template-areas:
+        "app__hero app__hero app__articleCard"
+        "app__hero app__hero app__articleCard"
+        "app__articles app__articles app__articles";
+      column-gap: 2rem;
+      row-gap: 4rem;
+    }
   }
 
   &__articles {
     display: flex;
     flex-direction: column;
     gap: 2rem;
+
+    @include desktop {
+      flex-direction: row;
+    }
+  }
+
+  &__hero {
+    grid-area: app__hero
+  }
+
+  &__articleCard {
+    grid-area: app__articleCard;
+  }
+
+  &__articles {
+    grid-area: app__articles;
   }
 }
